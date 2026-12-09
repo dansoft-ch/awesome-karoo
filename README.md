@@ -2,56 +2,26 @@
 
 A community-driven list of known extensions and resources for the Karoo cycling computer.
 
+## [Browse the extension directory →](https://timklge.github.io/awesome-karoo)
+
+Available at [https://timklge.github.io/awesome-karoo](https://timklge.github.io/awesome-karoo)
+
+[![Screenshot of the awesome-karoo extension directory with search, filters, quick tags, and the extension table](docs/images/extension-directory.png)](https://timklge.github.io/awesome-karoo-test)
+
 ## Table of Contents
 
 - [Introduction](#introduction)
 - [Installation of extensions on your device](#installation-of-extensions-on-your-device)
   - [Sideloading](#sideloading)
-- [Extensions featured in the Hammerhead library](#extensions-featured-in-the-hammerhead-library)
-  - [VinHKE](#vinhke)
-  - [karoo-kpower](#karoo-kpower)
-  - [karoo-kremote](#karoo-kremote)
-  - [karoo-kdoubletype](#karoo-kdoubletype)
-  - [karoo-kactions](#karoo-kactions)
-  - [karoo-reminder](#karoo-reminder)
-  - [karoo-powerbar](#karoo-powerbar)
-  - [karoo-headwind](#karoo-headwind)
-  - [karoo-tilehunting](#karoo-tilehunting)
-  - [karoo-spintunes](#karoo-spintunes)
-  - [KPedal](#KPedal)
-  - [Wattramp](#wattramp)
-- [Other extensions](#other-extensions)
-  - [Ki2](#ki2)
-  - [KarooFlightRadar](#KarooFlightRadar)
-  - [kxradar](#kxradar)
-  - [kxtheme](#kxtheme)
-  - [kxgear](#kxgear)
-  - [karoo-routegraph](#karoo-routegraph)
-  - [Waypoints](#waypoints)
-  - [karoo-notepad](#karoo-notepad)
-  - [karoo-wprimebalance](#karoo-wprimebalance)
-  - [WPrimeKarooExtension](#WPrimeKarooExtension)
-  - [karoo-colorspeed](#karoo-colorspeed)
-  - [CupRoute](#CupRoute)
-  - [eiRadar](#eiRadar)
-  - [7climb](#7climb)
-  - [karoo-wattspeed](#karoo-wattspeed)
-  - [k-breathe](#k-breathe)
-  - [nomride](#nomride)
-  - [karoo-metrics-overlay](#karoo-metrics-overlay)
-  - [Barberfish](#barberfish)
-  - [WaxWatch](#WaxWatch)
-  - [velovigil](#velovigil)
-  - [sk0711-graph](#sk0711-graph)
-  - [karoo-ksafe](#karoo-ksafe)
-  - [karoo-gearbeeper](#karoo-gearbeeper)
-  - [WaterMelonControl](#watermeloncontrol)
 - [Libraries](#libraries)
   - [ktor-client-karoo](#ktor-client-karoo)
+  - [karoo-ext-testing](#karoo-ext-testing)
 - [Resources](#resources)
   - [karoo-ext](#karoo-ext)
   - [karoo-custom-mapstyle](#karoo-custom-mapstyle)
+  - [karoo-bulk-exporter](#karoo-bulk-exporter)
 - [Contributing](#contributing)
+- [Building the website](#building-the-website)
 - [License](#license)
 
 ## Introduction
@@ -81,371 +51,6 @@ If you are using a Karoo 2, you can use manual sideloading:
 
 To update extensions after you have installed them, long-tap the app icon on the main menu and select "Update" (works on both Karoo 2 and Karoo 3).
 
-## Extensions featured in the Hammerhead library
-
-### VinHKE
-- **Extension Name:** [Vin-HkE](https://github.com/maduwatas/Vin-HkE)
-  - Description: Vin HkE is an extension implementation for Hammerhead Karroo based on Vin's CORE and the new Hammerhead SDK for its GPS devices. Tested in Hammerhead K2 and K3 devices. Vin is an Android training and planning app for cycling with more than 4 years of life and a 5-star rating on Google Play. 
-  - License: Closed Source, Freeware
-  - Features:
-    - Workout player
-    - Virtual pace partner
-    - Colored data fields
-    - Graphical data fields for power, heart rate
-    - Custom alerts based on time, pulse, power, calories burned
-    - Pit board
-   
-### karoo-kpower
-- **Extension Name:** [karoo-kpower](https://github.com/lockevod/Karoo-KPower)
-  - Description: Adds a virtual power meter device
-  - License: Open Source, Apache 2
-  - Features:
-    - Virtual power meter that estimates your wattage based on rolling resistance, FTP, headwind, drag coefficient and more
-
-### karoo-kremote
-- **Extension Name:** [karoo-kremote](https://github.com/lockevod/Karoo-KRemote)
-  - Description: KRemote allows to use a remote with Karoo and perform some actions with it (swipe screens, etc)
-  - License: Open Source, Apache 2
-  - Features:
-    - Use ANT+ remotes with the Karoo to swipe screens or trigger a back button press (map zoom etc. depending on current view)
-    
-### karoo-kdoubletype
-- **Extension Name:** [karoo-KDoubleType](https://github.com/lockevod/Karoo-KDoubleType)
-  - Description: This extension for Karoo allows to use custom fields with double types in the same field(HR in right, Power in left, etc)
-  - License: Open Source, Apache 2
-  - Features:
-    - Show fields with two types of data in the same field
-   
-### karoo-kactions
-- **Extension Name:** [karoo-KActions](https://github.com/lockevod/Karoo-KActions)
-  - You can use [karoo-ksafe](#karoo-ksafe) (new app with more features)
-  - Description: KActions allows to execute webhooks and send automated messages (whatsapp or sms with live tracking) when you start, stop, your activity in a karoo GPS 
-  - License: Open Source, MIT
-  - Features
-    - Send automated notifications when you start or finish a bike ride. Now compatible with multiple messaging providers
-    - Execute automated actions (webhook)
-    - Execute custom custom action (webhook) from custom datafield
-    - Send custom messages directly from a button (custom datafield)
-
-### karoo-reminder
-- **Extension Name:** [karoo-reminder](https://github.com/timklge/karoo-reminder)
-  - Description: Shows in-ride alerts based on custom triggers
-  - License: Open Source, Apache 2
-  - Features:
-    - Set up reminders that are shown during riding
-    - Reminders can be set to activate after a specific time interval, distance traveled, or when a sensor value is outside a defined range (e.g., heart rate exceeds zone 2)
-    - Reminders can be set to turn on the screen, play a beep tone and sound over bluetooth, show a custom text and auto-dismiss after a specified duration
-
-### karoo-powerbar
-- **Extension Name:** [karoo-powerbar](https://github.com/timklge/karoo-powerbar)
-  - Description: Shows an overlay power bar at the edge of the screen. Created as a replacement for the LED bars on wahoo cycling computers.
-  - License: Open Source, Apache 2
-  - Features:
-    - Show colored bars at the top or bottom of the screen that are filled depending on current power output or heart rate
-    - Bars are always displayed on top of apps (i. e. the ride app)
-
-### karoo-headwind
-- **Extension Name:** [karoo-headwind](https://github.com/timklge/karoo-headwind)
-  - Description: Adds a visual data field showing the wind direction and speed relative to your riding path, as well as an hourly weather forecast.
-  - License: Open Source, Apache 2
-  - Features:
-    - Show current headwind speed and direction in a datafield
-    - Periodically fetches weather data from [open-meteo.com](https://open-meteo.com)
-    - Show current weather conditions and forecasted weather conditions for the next hours in a datafield (precipitation, wind speed, temperature, cloud cover...)
-    - Additional data fields for surface pressure, cloud cover etc
-
-### karoo-tilehunting
-- **Extension Name:** [karoo-tilehunting](https://github.com/timklge/karoo-tilehunting)
-  - Description: Adds a map overlay that shows explored tiles and an alert if you ride into an unexplored one. Connects to [statshunters.com](https://www.statshunters.com).
-  - License: Open Source, Apache 2
-  - Features:
-    - Shows outlines of explored StatsHunters tiles, biggest square, clusters and unexplored tiles
-    - Shows an alert if you ride into an unexplored tile
-    - Optionally, shows lines of past activities on the map
-    - Data fields that show the number of explored tiles and recently explored tiles
-   
-### karoo-spintunes
-- **Extension Name:** [karoo-spintunes](https://github.com/timklge/karoo-spintunes)
-  - Description: Karoo datafield with media controls for Spotify
-  - License: Open Source, Apache 2
-  - Features:
-    - Play/pause, skip forward, skip backward, shuffle, repeat, add to queue, view and play playlist, view queue
-    - Thumbnails for currently played track and playlists
-    - Remote control the Spotify app running on your phone (or computer)
-    - Offline mode if Spotify is sideloaded on your Karoo (including volume control, automatic volume control based on ride speed)
-
-### KPedal
-- **Extension Name:** [KPedal](https://github.com/yrkan/KPedal)
-  - Description: Real-time pedaling efficiency extension for Hammerhead Karoo 2/3. Displays Balance, Torque Effectiveness, and Pedal Smoothness metrics from ANT+ Cycling Dynamics power meter pedals
-  - License: Open Source, MIT
-  - Features:
-    - KPedal provides cyclists with real-time feedback on pedaling technique during rides
-    - Data fields on Karoo ride screens
-    - Companion app for training drills, ride history, analytics, and achievement tracking
-
-### Wattramp
-- **Extension Name:** [Wattramp](https://github.com/yrkan/wattramp)
-  - Description: Free FTP testing extension for Hammerhead Karoo cycling computers. No subscriptions, no accounts, works completely offline.
-  - License: Open Source, MIT
-  - Features:
-    - WattRamp lets you perform FTP tests directly on your Karoo with real-time data fields during your ride
-    - Test Protocols: Ramp Test (~ 20 min), 20 minute test (~ 60 min), 2x8 minute test (~ 50 min)
-    - Data fields for current interval, target power, test progress, power zone and more
-
-## Other extensions
-
-### Ki2
-- **Extension Name:** [Ki2](https://github.com/valterc/ki2)
-  - Description: Ki2 is a companion app for electronic shifting groupsets produced by a Japanese company.
-  - License: Open Source, MIT
-  - Features:
-    - Pair and connect to electronic shifting groupsets
-    - Configure actions for hood 
-    - Change shifting mode
-    - Setup Karoo ride profiles with shifting data elements    
-    - While in a ride, control Karoo from the shifting buttons
-    - Overlay with shifting information while in Ride
-    - Receive notifications when shifting battery is low
-    - Audio alerts before upcoming synchro shift or when reaching shifting limits
-
-### KarooFlightRadar
-- **Extension Name:** [KarooFlightRadar](https://github.com/KiloDeltaApps/KarooFlightRadar)
-  - Description: Flight radar data field for the karoo
-  - License: Open Source, Apache 2
-  - Features:
-    - Real-Time Aircraft Tracking: Displays nearby aircraft using open-source flight data APIs
-    - Customizable Radar Display: Supports North-Up and Track-Up (Bearing-Up) orientation modes
-    - Adjustable Range: Configure the maximum display range while cycling using the notification
-    - Customizable Labels: Toggle display of Call sign, Aircraft Type, Registration, Altitude, Ground Speed, and Vertical Speed
-    - Filter based on altitude, speed and elevation above horizon.
-
-### kxradar
-- **Extension Name:** [kxradar](https://github.com/itxsvv/kxradar)
-  - Description: Hammerhead Karoo extension which allows to configure radar alerts
-  - License: Open Source, Apache 2
-  - Features:
-    - Replace the radar alert sound with a custom beep
-    - Control the radar light based on passing vehicles to save battery
-
-### kxtheme
-- **Extension Name:** [kxtheme](https://github.com/itxsvv/kxtheme)
-  - Description: Hammerhead Karoo extension which allows to change basic map colors
-  - License: Open Source, Apache 2
-  - Features:
-    - Customize map colors
-
-### kxgear
-- **Extension Name:** [kxgear](https://github.com/itxsvv/kxgear)
-  - Description: Bike parts mileage tracker
-  - License: Open Source, Apache 2
-  - Features:
-    - Track mileage for chains, cassettes, tires, and other bike components automatically after rides.
-    - Set custom mileage alerts for each part and manage multiple bikes with local offline storage.
-
-### karoo-routegraph
-- **Extension Name:** [karoo-routegraph](https://github.com/timklge/karoo-routegraph)
-  - Description: Adds an alternative route elevation profile data field that includes POIs and climbs
-  - License: Open Source, Apache 2
-  - Features:
-    - Colorized route elevation profile with climbs and markers for POIs
-    - Vertical / flipped route elevation profile that shows climbs and POIs with their names and remaining distance
-    - Data fields that show the remaining elevation and distance to the next POI on the route
-    - Minimap datafield that can be added to any data page
-    - Traffic incident reporting on loaded route (requires [HERE maps](https://www.here.com/platform) API key)
-    - Look up nearby POIs of selected categories (e.g., supermarkets) in your proximity or ahead on your route, and initiate navigation to them
-   
-### Waypoints
-- **Extension Name:** [Waypoints](https://github.com/dimskiy/WaypointsKaroo)
-  - Description: Waypoints is the extension app improving the navigation convenience: POI online search & offline storage, click-to-navigate.
-  - License: Open Source, Apache-2.0
-  - Features:
-    - Search online for restaurants, shops, cafes etc
-    - Open the location of found POIs in the native Karoo navigation app
-    - Perform search of spots nearby using device location
-    - Support for device-installed SIM cards to perform search with no Wi-Fi available
-    - Save POIs for offline use
-
-### karoo-notepad
-- **Extension Name:** [karoo-notepad](https://github.com/timklge/karoo-notepad)
-  - Description: Minimalistic extension that provides a datafield you can put your own text on
-  - License: Open Source, Apache 2
-  - Features:
-    - Open the extension from the menu to input some custom text
-    - Datafield that displays the custom text during riding
-    - Additional datafield that can be clicked to open the text editor   
-
-### karoo-wprimebalance
-- **Extension Name:** [karoo-wprimebalance](https://github.com/currand/karoo-wprimebalance)
-  - Description: Karoo datafield displaying metrics related to W' Balance
-  - License: Open Source, Apache 2
-  - Features:
-    - Calculate W' Balance based on Skiba et. al. method optimized for real-time computation
-    - Raw W' Balance remaining in Joules
-    - W' Balance as a percentage of reaming capacity
-    - Time to exhaust
-    - In-ride computation of values if you are unsure or have not tested recently
-    - Display of newly computed values post-ride
-
-### WPrimeKarooExtension
-- **Extension Name:** [WPrimeKarooExtension](https://github.com/apopovsky/WPrimeKarooExtension)
-  - Description: Track your anaerobic capacity in real-time and never blow up on climbs or sprints again
-  - License: Open Source, Apache 2
-  - Features:
-    - This extension brings W Prime (W') balance tracking to your Karoo 3 cycling computer
-    - W Prime represents your finite anaerobic energy reserve (think of it as a battery that depletes when you push hard above your threshold and recharges when you ease off)
-    - Six scientific algorithms - Choose the model that fits your training style
-    - Real-time tracking - Updated every second during your ride
-   
-### karoo-colorspeed
-- **Extension Name:** [karoo-colorspeed](https://github.com/currand/karoo-colorspeed)
-  - Description: A Hammerhead Karoo extension to display speed with a colored background and icons
-  - License: Open Source, Apache 2
-  - Features:
-    - Current vs. ride average
-    - Current vs. last lap average
-    - Current lap average vs. last lap average
-    - Current speed vs. target speed
-    - Lap speed vs. target speed
-
-### CupRoute
-- **Extension Name:** [CupRoute](https://github.com/nairdam88/cuproute)
-  - Description: Offline, curated specialty coffee shop finder for cyclists using Hammerhead Karoo devices.
-  - License: Closed Source, Freeware
-  - Features:
-    - Offline database of specialty coffee shops in Europe
-    - Search by name or city
-    - Sort locations by distance using your current location
-    - Filter locations that are open now
-    - Open locations directly in the native Karoo navigation app
-
-### eiRadar
-- **Extension Name:** [eiRadar](https://github.com/yrkan/eiradar)
-  - Description: Smart rear radar extension for Hammerhead Karoo
-  - License: Open Source, MIT
-  - Features:
-    - Provides sound, vibration, and visual alerts when vehicles approach from behind
-    - Configurable distance thresholds, smart cooldowns, automatic night mode, and speed gate filtering
-    - Works with any ANT+ radar
-    - Free, offline, open-source.
-   
-### 7climb
-- **Extension Name:** [7climb](https://github.com/yrkan/7climb)
-  - Description: Smart climbing assistant for Hammerhead Karoo that helps riders make better decisions on climbs through real-time pacing
-  - License: Open Source, MIT
-  - Features:
-    - W′ balance analysis
-    - Power targets
-    - Tactical terrain insights
-
-### karoo-wattspeed
-- **Extension Name:** [karoo-wattspeed](https://github.com/timklge/karoo-wattspeed)
-  - Description: Provides speed values based on power when riding indoors
-  - License: Open Source, Apache 2
-  - Features:
-    - Provides a virtual speedometer that calculates speed from power independently of flywheel speed and gearing on smart trainers
-
-### k-breathe
-- **Extension Name:** [k-breathe](https://github.com/gloscherrybomb/k-breathe)
-  - Description: Hammerhead Karoo application for Tymewear Vitalpro Breathing sensor
-  - License: Open Source, MIT
-  - Features:
-    - Display live breathing metrics
-    - Record metrics to fit file
-
-### nomride
-- **Extension Name**: [nomride](https://github.com/yrkan/nomride)
-  - Description: Track carb balance, burn rate, hydration, and get eat/drink reminders during rides — all directly on your Karoo screen
-  - License: Open Source, MIT
-  - Features:
-    - Real-time balance of carbs eaten vs burned, based on power/FTP zones
-    - Water intake logging with rate (ml/h) and sip count
-    - Configurable reminders based on time intervals
-    - Log food and water via bonus actions or tap
-    - Carb data written to FIT files for post-ride analysis
-    - Pre-configured food items (gels, bars, bananas, etc.)
-
-### karoo-metrics-overlay
-- **Extension Name**: [karoo-metrics-overlay](https://github.com/zenpeartree/karoo-metrics-overlay)
-  - Description: Karoo bike computer app that streams live ride metrics as a browser overlay for OBS live streaming
-  - License: Open Source, Apache 2
-  - Features:
-    - Streams live ride metrics over WiFi as a browser overlay
-    - Designed for live streaming with OBS Studio, Streamlabs, or any tool that supports browser sources.
-
-### Barberfish
-- **Extension Name**: [Barberfish](https://github.com/jpweytjens/barberfish)
-  - Description: Barberfishes keeps Hammerheads sharp, in the ocean and on your bike. Native-feeling data field enhancements for the Hammerhead Karoo.
-  - License: Open Source, Apache 2
-  - Features:
-    - A three-column HUD shows speed, heart rate, and power side by side with zone coloring
-    - Zone coloring supports both background-fill and text-color styles across four palettes
-    - Time fields use a consistent, unambiguous format across all durations
-    - Average speed fields support a single target or a min/max range with threshold coloring
-
-### WaxWatch
-- **Extension Name**: [WaxWatch](https://github.com/shinytoaster/WaxWatch)
-  - Description: WaxWatch is a Hammerhead Karoo extension designed to help cyclists track their chain wax life across multiple Activity Profiles. By considering the rider's weight and the surface type ridden on, it calculates a dynamic remaining lifespan for your chain wax, ensuring you re-wax your chain at the optimal time.
-  - License: GPL 3
-  - Features:
-    - Profile-Specific Tracking: Maps wax life independently to every user-defined Activity Profile on your Karoo.
-    - Wax Type Selector: Choose from popular chain waxes (Generic Paraffin, CeramicSpeed UFO, Silca Secret, etc.) to establish an absolute manufacturer baseline distance.
-    - Dynamic Weight Algorithm: Adjusts the chosen wax baseline symmetrically from a 75kg benchmark — lighter riders get more life, heavier riders get less (reflecting real-world drivetrain wear differences).
-    - Surface Multipliers: Apply different wear rates based on the typical terrain for each profile
-    - Automatic Background Tracking
-    - Rewax Alerts
-
-### velovigil
-- **veloVigil:** [veloVigil](https://github.com/velovigil/velovigil-karoo)
-  - Description: Data-sovereign cycling intelligence with Polar H10 HRV and crash detection. Streams HR to Karoo as native sensor, computes real-time RMSSD/SDNN/pNN50 from RR intervals, detects crashes via filtered accelerometer data. Telemetry syncs to rider's own Cloudflare backend for AI-powered coaching via their own Claude instance. Your ride. Your data. Your AI.
-  - License: Open Source, MIT
-  - Features:
-    - Polar H10 BLE connection with HR streaming to Karoo display
-    - Real-time HRV computation (RMSSD, SDNN, pNN50) from RR intervals
-    - Crash detection with filtered g-force (4g+ sustained, strap bounce filtering)
-    - Jump/airborne detection with hang time calculation
-    - Adaptive nutrition and hydration alerts (kJ-based, not timers)
-    - Offline-first telemetry buffering with automatic sync
-    - Fleet dashboard for coaches (multi-rider live monitoring)
-    - AI coaching via user's own Claude instance — data never leaves rider's control
-
-### sk0711-graph
-- **sk0711-graph:** [sk0711-graph](https://github.com/svenk0711/sk0711-graph)
-  - Description: A Hammerhead Karoo extension that adds two graphical data fields showing the recent history of heart rate and power as a zone-colored curve.
-  - License: Open Source, Apache2
-  - Features:
-    - HR Zone Graph and Power Zone Graph as separate graphical data fields.
-    - Curve color follows the Karoo zone of each sample (5 HR zones, 7 power zones).
-    - Current value, average, and max shown alongside the curve.
-    - Tap a field to cycle its time window: 1 min → 5 min → Full ride. Each field keeps its own window.
-### karoo-ksafe
-- **Extension Name:** [karoo-KSafe](https://github.com/lockevod/Karoo-KSafe)
-  - Description: KSafe is a free, open-source safety extension for Karoo. It monitors your ride and automatically alerts your emergency contacts if something goes wrong — crash detected, no check-in, or speed suddenly drops — and allows you to manually trigger an SOS from your ride screen and custom messages!
-  - License: Open Source, MIT
-  - Features
-    - Detect crashes and sent notifications to your contacts
-    - Send automated notifications when you start or finish a bike ride. Now compatible with multiple messaging providers
-    - Send custom messages directly from a button (custom datafield)
-
-### karoo-gearbeeper
-- **Extension Name:** [karoo-gearbeeper](https://portcity.tech/karoo-gearbeeper/)
-  - Description: Beeps when you reach either end of your cassette on SRAM AXS drivetrains, so you always know when you're out of gears without looking down.
-  - License: Closed Source, Freeware
-  - Features:
-    - Audible alert when shifting to the physical small or large cog
-    - Cross-chain awareness — recognizes SRAM's blocked combinations (e.g. 35×11 on a 48/35 with 10-33 cassette) as effective cassette ends and alerts there too
-    - Distinct beep patterns: double beep for physical ends, triple beep for cross-chain-blocked ends; descending pitch for small cog, ascending for large cog
-    - Alert resets when you shift away from an endpoint — no repeated beeps while sitting on an end gear
-    - Supports Road 2x, Road 1x, MTB (Eagle AXS), and Gravel SRAM AXS drivetrain configurations
-
-### WaterMelonControl
-- **Extension Name:** [WaterMelonControl](https://github.com/sksense/karoo-WaterMelonControl)
-  - Description: Karoo extension with media playback and volume control widgets for sideloaded music apps.
-  - License: Open Source, Apache 2
-  - Features:
-    - PLAYING widget shows the current track and artist and opens the active media app
-    - MEDIA widget provides play/pause, next, and previous controls
-    - VOLUME widget adjusts device music volume from a Karoo data page
-
 ## Libraries
 
 ### ktor-client-karoo
@@ -456,6 +61,16 @@ To update extensions after you have installed them, long-tap the app icon on the
   - Features:
     - Simplifies making http request via the Karoo System Service
     - Works even if the Karoo itself has no wifi connection. (Karoo Companion required)
+
+### karoo-ext-testing
+
+- **Library Name:** [karoo-ext-testing](https://github.com/nikosavola/karoo-ext-testing)
+  - Description: Test doubles for the Karoo system side of karoo-ext, to test extensions on the JVM or an emulator without a Karoo
+  - License: Open Source, Apache 2
+  - Features:
+    - Fake `KarooSystemService` for Robolectric and emulator tests: data streams, location, ride state, navigation, HTTP, FIT, views and map effects
+    - Fake Bluetooth LE sensors and lights, with assertions for cleanup and ride restarts
+    - Test and debug tooling only, not for release APKs
 
 ## Resources
 
@@ -477,7 +92,7 @@ We welcome contributions to this repository! If you have developed an extension 
 
 1. **Fork** the repository on GitHub.
 2. **Create** a new branch for your contribution (`git checkout -b feature/your-extension`).
-3. **Add** your extension details in the appropriate section of this README file.
+3. **Add** your extension details in the appropriate section of this README file and in `extensions.json` for the website.
 4. **Commit** your changes (`git commit -m 'Add your extension'`).
 5. **Push** to the branch (`git push origin feature/your-extension`).
 6. **Submit** a pull request.
@@ -486,6 +101,13 @@ Please ensure that your contribution includes:
 - A clear description of the extension or resource.
 - License information.
 - Features and benefits of the extension.
+
+## Building the website
+
+The Go application in [`generator/`](generator/README.md) builds the website in
+`generator/output/` from `static/` and `extensions.json`, resolving extension versions
+and GitHub statistics at build time. The catalogue is both embedded in `index.html`
+and available as `catalogue.json`. See the [generator documentation](generator/README.md).
 
 ## License
 
